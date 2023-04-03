@@ -42,3 +42,50 @@ If you already know how to code and have an editor, then you can skip this part.
 
 To build and run your game, follow instructions on [the documentation](https://github.com/ChapelR/tweego-setup#basic-tweego-setup-v3). 
 
+## File Organization & Setup
+
+In this section, we'll discuss how to organize your JavaScript files for better maintainability and how to control the loading order of your files. It's crucial to load your scripts in the correct order. Incorrect script loading can lead to unexpected behavior and errors in your game!
+
+### Organizing JavaScript Files into Directories
+
+It's a good practice to organize your JavaScript files into different directories based on their purpose. For a Twine project with xAPI integration, you can create the following directories inside the `src/scripts` folder:
+
+- `config`: This directory can hold configuration-related files such as `dependencies.js` and `xapi-config.js`.
+- `helpers`: This directory can contain helper functions and utility scripts that you can re-use across templates.
+- `statements`: This directory can store xAPI statement files for different xAPI verbs. Our recommendation is to create a separate file for each verb your project uses, although a very small project might only need one fole, wnd another project might need subdirectories for verbs! 
+
+### Controlling the Loading Order of JavaScript Files
+
+By default, JavaScript and CSS files are loaded from the `src/scripts` and `src/styles` directories in any order. To control the loading order of your JavaScript files, you can modify the files object located at the top of the /build.js file.
+
+Here's an example of a recommended setup for the files object as they appear in this project's `/build.js` file:
+
+```
+// list of javascript and CSS files (optional)
+// leave the arrays empty and the files in the relevant folders will be compiled in the order provided by the OS
+const files = {
+    // if you choose to include lists of files, only the included files will be compiled!
+    js : [
+        "config/dependencies.js", 
+        "config/xapi-config.js", 
+        "helpers/cookie-randomize.js", 
+        "helpers/void-statement.js",
+        "helpers/send-statement.js", 
+        "helpers/context.js",
+        "helpers/sugar-cube-macros.js",
+        "statements/accessed.js",
+        "statements/interacted.js",
+        "statements/preferred.js",
+        "statements/answered.js",
+        "statements/completed.js",
+        "statements.js"
+    ],
+    css : [
+        // if order of files is important, list them here in the correct order
+    ]
+};
+```
+
+By listing your JavaScript files in the desired loading order within the js array, you can ensure that the files are loaded correctly during the build process.
+
+By following these recommendations, you can improve the organization and maintainability of your Twine project, ensuring that your code is easy to navigate and modify as your project grows in complexity.
