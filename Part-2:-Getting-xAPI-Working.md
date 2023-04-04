@@ -74,6 +74,7 @@ const loadXAPIWrapper = $.getScript("https://gmdoug.sfo3.cdn.digitaloceanspaces.
         console.log('xAPI wrapper file loaded');
     }
 );
+
 ```
 
 — Note that the author of this guide is hosting the `xapiwrapper-1-11.js` wrapper on his own site. Consider hosting it yourself if you are going to use it on a larger project. At the time of wrtiting, I cannot get the current versions to work properly. 
