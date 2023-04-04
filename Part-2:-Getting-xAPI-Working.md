@@ -50,14 +50,14 @@ src
 
 *Remember:* After organizing your project environment, you should update the `/build.js` file to include the correct paths for the JavaScript files in the files object, as described in Part 1.
 
-## Add Dependemncies
+## Add Dependencies
 
 You need the ADL Wrapper, which itself has a dependency of crypto.js, to send xapi statements to your LRS. Add this to your dependencies file:
 
-```
+
 ## Loading Dependencies
 
-In your Twine project, create a new JavaScript file called dependencies.js. Put it in the `config` folder if following the instrucitons fromthe previous part.
+In your Twine project, create a new JavaScript file called dependencies.js. Put it in the `config` folder if following the instructions from the previous part.
 
 Add the following code to load the required libraries:
 
@@ -77,7 +77,7 @@ const loadXAPIWrapper = $.getScript("https://gmdoug.sfo3.cdn.digitaloceanspaces.
 
 ```
 
-— Note that the author of this guide is hosting the `xapiwrapper-1-11.js` wrapper on his own site. Consider hosting it yourself if you are going to use it on a larger project. At the time of wrtiting, I cannot get the current versions to work properly. 
+— Note that the author of this guide is hosting the `xapiwrapper-1-11.js` wrapper on his own site. Consider hosting it yourself if you will use it on a larger project. At the time of wrtiting, I cannot get the current versions to work properly. 
 
 
 
