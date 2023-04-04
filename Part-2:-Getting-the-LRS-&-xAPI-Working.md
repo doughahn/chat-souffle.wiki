@@ -1,4 +1,4 @@
-## What is this "API" and "LKRS Stuff anyway?
+## What is this "API" and "LRS Stuff anyway?
 
 API stands for Application Programming Interface. In simple terms, an API allows different software applications to communicate with each other. It acts as a bridge between two systems, defining a set of rules and protocols that developers can use to access the functionality and data of another software system.
 
