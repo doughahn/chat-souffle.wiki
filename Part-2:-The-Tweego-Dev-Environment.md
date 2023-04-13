@@ -20,10 +20,15 @@ Syntax highlighting: By using a code editor with syntax highlighting support for
 
 #### Install Tweego
 
+You will need to use your command line. 
+
+1. Get [NodeJS](docs/installing-node.md) if needed. 
 1. Visit the Tweego [GitHub releases page](https://github.com/tmedwards/tweego/releases).
 1. Download the appropriate Tweego version for your operating system (Windows, macOS, or Linux).
 1. Extract the downloaded ZIP file to a location of your choice.
 1. Add the extracted folder to your system's PATH environment variable. This will allow you to run the tweego command from anywhere in your terminal or command prompt. You can follow [these instructions](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/) for Windows 10, or [these instructions](https://coolestguidesontheplanet.com/add-shell-path-osx/) for macOS.
+
+We used the [Tweego boilerplate](https://github.com/ChapelR/tweego-setup) to start this project. Please refer to their readme for full documentation. 
 
 ## Install Visual Studio Code (recommennded)
 
