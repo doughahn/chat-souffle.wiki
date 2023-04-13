@@ -89,3 +89,47 @@ Here's the good stuff. We organized our xAPI statements by Verb. As the project 
 
 > :exclamation: **Update `build.js`**  
 > After adding new files, don't forget to update the `/build.js` file! 
+
+## Compile the Code
+
+First, our Twine app has TWO LRS's! Our preferred method is to separate test data from real user data. So, we use two Veracity LRSs. When we test, we compile using a development variable, and when we push to production were use a production variable. 
+
+You need to tell Tweego which environment you're using before compiling if you want to use a similar setup! Look at `/scripts/xapi-config.js` and find the following lines:
+
+```
+// Set environment to 'development' or 'production'
+setupXAPIConfig.environment = 'development'; 
+```
+
+Change `setupXAPIConfig.environment = 'development';` to either 
+
+```
+setupXAPIConfig.environment = 'development'; 
+```
+
+or
+
+```
+setupXAPIConfig.environment = 'production'; 
+```
+
+### Compile Commands
+
+If you're in Visual Studio Code, go to `Terminal` -> `New Terminal`. A terminal window will open at the bottom of your editor. Type 
+
+```
+npm run build:test
+```
+
+to compile the project to the `/dist` directory. (this should be changed by the project owner to a `/test` directory later and is on the list). You should now see a file names `soufflé's.html` in your folder. You can double click it and run the Twine experience in your browser of choice! 
+
+When you are ready for production, type
+
+```
+npm run build
+```
+
+and it will compile a `soufflé's.html` file to the project's root directory. 
+
+Double-click, tinker, and enjoy!
+
