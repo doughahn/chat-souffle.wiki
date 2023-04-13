@@ -8,7 +8,7 @@ In this section, we will walk you through the process of setting up a Learning R
 2. [Create an LRS](https://lrs.io/docs/manual/basics/#Creating-LRSs)
 3. [Create an Access Key](https://lrs.io/docs/manual/basics/#xAPI-Access-Keys)
 
-> :pencil2: **Access Key vs Login**
+> :pencil2: **Access Key vs Login**  
 > Ann access key is not the login! This is a unique identifier for your your application when it interacts with the LRS API. In the case of an xAPI LRS, the access key usually consists of a username (key) and password (secret) pair. These credentials are different from the login credentials you use to access the LRS management dashboard. 
 
 ## Hook Up xAPI
@@ -18,7 +18,7 @@ At last! After setting up the Tweego Boilerplate and your LRS, organize your pro
 1. Look inside the `src/scripts` folder, at the `config` directory. This directory will store your xAPI dependencies and configuration files.
 2. Look in `xapi-config.js` inside the config directory, change the items after the parenthesis to your usrename and password. Thhis project uses two LRS's, one for development and one for production. Just use the same one, or make two LRS's (and two keys) in Veracity!
 
-> :pencil2: **A note on Security**
+> :pencil2: **A note on Security**  
 > This method potentially exposes your key to the world. Depending on your project, this may or may not be OK. You can set up environment variables for your project, but that;s outside the scope of this project. 
 
 ## Organize! 
@@ -87,5 +87,5 @@ This is just a place to store your reusable functions, which are often themselve
 
 Here's the good stuff. We organized our xAPI statements by Verb. As the project grows, you might create sub-folders for different objects! 
 
-> :exclamation: **Update `build.js`**
+> :exclamation: **Update `build.js`**  
 > After adding new files,don;t forget to update the `/build.js` file! 
