@@ -9,7 +9,7 @@ In this section, we will walk you through the process of setting up a Learning R
 3. [Create an Access Key](https://lrs.io/docs/manual/basics/#xAPI-Access-Keys)
 
 > :pencil2: **Access Key vs Login**  
-> Ann access key is not the login! This is a unique identifier for your your application when it interacts with the LRS API. In the case of an xAPI LRS, the access key usually consists of a username (key) and password (secret) pair. These credentials are different from the login credentials you use to access the LRS management dashboard. 
+> An access key is not the same thing as your Veracity login! The key is a unique identifier for your your app. In our case the key consists of a username (key) and password (secret) pair. 
 
 ## Hook Up xAPI
 
