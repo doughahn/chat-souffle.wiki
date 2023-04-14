@@ -30,9 +30,9 @@ You will need to use your command line.
 
 We used the [Tweego boilerplate](https://github.com/ChapelR/tweego-setup) to start this project. Please refer to their readme for full documentation. 
 
-## Install Visual Studio Code (recommennded)
+## Install Visual Studio Code (recommended)
 
-If you already know how to code and have an editor, then you can skip this part. However Visual Studio Code is free and has some excellent built-in extensions for Tweego!
+If you already know how to code and have an editor you like, then you can skip this part. However Visual Studio Code is free and has some excellent built-in extensions for Tweego!
 
 1. Visit the Visual Studio Code [download page](https://code.visualstudio.com/Download).
 1. Download the installer for your operating system (Windows, macOS, or Linux).
