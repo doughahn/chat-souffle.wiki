@@ -22,7 +22,7 @@ Verb: steered
 Object: whaleboat #10
 ```
 
-You don't need to be a coding whiz to understand that, but if you've ever looked at a JSON object, you might see how this can come together in production code. Since it's built with natural language, I believe once xAPI is better known, it will be powerfully leveraged in true domain-driven environments alongside functional programming.
+You don't need to be a coding whiz to understand that, but if you've ever looked at a JSON object you might see how this can come together to become actual real code. Since it's built with natural language, I believe once xAPI is better known, it will be powerfully leveraged in true domain-driven environments alongside functional programming.
 
 #### Your Team's Dictionary Already Exists (Probably)
 
