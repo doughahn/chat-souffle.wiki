@@ -103,7 +103,7 @@ sendTheBigRedScaryButtonStatement =
             the user told us they were brave by clicking the big-red-scary-button.
 ```
 
-This is something that, perhaps, everyone on the team could read, workshop, and approve. They might even be able to parse the meaning of the production statement — not the details, perhaps, but they might at least understand the core logic:
+This is something that, perhaps, everyone on the team could read, workshop, and approve. Get in deep enough and the whole team might even be able to get the gist of the production code — not all the boring details, perhaps, but enough to understand the basic logic the developer wrote… and if they can understand that, they can review and approve code! 
 
 ```
 function sendTheBigRedScaryButtonStatement(buttonId) {
@@ -139,7 +139,9 @@ function sendTheBigRedScaryButtonStatement(buttonId) {
 };
 ```
 
-Working together to logic out the learning experience's core xAPI statements equips the whole team to collaborate on a higher level, perform code reviews together, maintain their app, deploy and adapt with greater frequency, and avoid writing tedious documentation that can get out-of-sync with reality (the code serves as documentation in and of itself).
+How awesome would it be to design your data before writing a single line of code, to embody your learning objectives in the very bones of your application? 
+
+Working together to logic out the learning experience's core xAPI statements equips the whole team to collaborate on a higher level, perform code reviews together, maintain their app, deploy and adapt with greater frequency, and avoid writing tedious documentation that can get out-of-sync with reality (the code serves as documentation in and of itself). 
 
 ### Use lo-fi tools for hi-fi output
 
