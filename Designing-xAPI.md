@@ -2,7 +2,7 @@ Below is an outline of what I believe may be a best practice for teams developin
 
 ## The Goal
 
-The code should match the domain expert's mental model. Your SME should be able to read your xAPI and understand what it's tracking. This allows them to perform basic code reviews; a side benefit is that you need minimal documentation because the code uses language everyone can understand. xAPI is then more maintainable. DDD calls this [ubiquitous language])https://martinfowler.com/bliki/UbiquitousLanguage.html)
+The code should match the domain expert's mental model. Your SME should be able to read your xAPI and understand what it's tracking. This allows them to perform basic code reviews; a side benefit is that you need minimal documentation because the code uses language everyone can understand. xAPI is then more maintainable. DDD calls this [ubiquitous language](https://martinfowler.com/bliki/UbiquitousLanguage.html)
 
 ## xAPI
 
