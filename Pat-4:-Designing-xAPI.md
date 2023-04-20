@@ -28,7 +28,7 @@ You don't need to be a coding whiz to understand that, but if you've ever looked
 
 #### Your Team's Dictionary Already Exists (Probably)
 
-xAPI has all the verbs ready to go — with citations! It's just like looking things up in a dictionary, and indeed it's meant for that. Everyone on the team should be able to look at an xAPI statement and reference its meaning. This keeps everyone on the same page. For example, [steered](https://profiles.adlnet.gov/profile/7664a2a0-1da3-4ec1-a3ba-421023d60dc2/concepts/4134edf8-b86e-4362-a844-20185291e400) is a verb used by the Department of Defense Education Activity group. It has a unique identifier and a crystal-clear use-case:
+xAPI has all the verbs ready to go — with citations! It's just like looking things up in a dictionary, and indeed it's meant for that. Everyone on the team can look at an xAPI JSON statement and find a reference its meaning, just in case they forget or need a refresher. This keeps everyone on the same page. For example, [steered](https://profiles.adlnet.gov/profile/7664a2a0-1da3-4ec1-a3ba-421023d60dc2/concepts/4134edf8-b86e-4362-a844-20185291e400) is a verb used by the Department of Defense Education Activity group. It has a unique identifier and a crystal-clear use-case:
 
 ```swift
 IRI - The IRI used to identify this in an xAPI statement.
@@ -41,33 +41,33 @@ CONCEPT NAME - English (en)
 steered
 
 DESCRIPTION - English (en)
-Guide or control the movement of a vehicle, vessel, or aircraft, for example by turning a wheel  
-or operating a rudder. Use with the 'KSA' extension with a value of 'S', with the 'category'  
-extension with a value of 'Continuous Movement', and with the 'interactivity level' extension  
-with a value of 3 or 4.
+Guide or control the movement of a vehicle, vessel, or aircraft, for 
+example by turning a wheel or operating a rudder. 
 ```
 
-xAPI is meant to be [interoperable](https://xapi.com/blog/semantic-interoperability/) — you can take any profile and all statements associated with it, and plug them into any other xAPI-configured database! Better yet, you don't have to reinvent the wheel because these incredibly useful dictionaries are public! Anyone can access [robust, open-source profiles](https://profiles.adlnet.gov/search) created by organizations serving a variety of domains — with use-cases from ship navigation to video marketing to the Internet of Things.
+In the case above, Doug was operating a sweep oar to steer the boat. Looks liek a good contender for our verb, and we haven't even written a single line of code yet. It almost feels like cheating. 
 
-If it doesn't exist, you can publish your own profile. 
+xAPI is meant to be [interoperable](https://xapi.com/blog/semantic-interoperability/) — you can take any profile and all statements associated with it, and plug them into any other xAPI-configured database! Better yet, you don't have to reinvent the wheel because these incredibly useful dictionaries are public! Anyone can access [robust, open-source profiles](https://profiles.adlnet.gov/search) with use-cases from ship navigation to video marketing to the internet of things. 
+
+If it doesn't exist, you can even publish your own profile. In fact, we may soon need one for AI projects. 
 
 #### Collaborate to discover ubiquitous language
 
-Discovering your ubiquitous language is not a one-way process. It should involve the domain expert — the SME — first and foremost, as well as the data people, engineers, learning professionals, and anyone else who's going to make an impact on your project (even a champion learner). In short: the whole team! Here are some exercises that might jump-start an xAPI project:
+Discovering your ubiquitous language is not a one-way process. It should involve the domain expert — the SME — first and foremost, as well as the data people, engineers, learning professionals, and anyone else who's going to make an impact on your project (a champion learner too). In short: the whole team! Here are some exercises that might jump-start an xAPI project:
 
-  - Discuss your learners and what information you want to collect from them. Should they be placed into groups? Maybe you already have compelling personas to use that the team wants to codify into their data. These and more are likely your first Actors.
+  - Discuss your learners and what information you want to collect from them. Should they be placed into groups? Maybe you already have compelling personas to use that the team wants to embody with data. These and more are likely your first Actors, as well as the seeds of more refined xAPI like contexts.
   - Discuss (or review) learning objectives and how they will be measured. This is the beginning of your Objects.
   - Poke around the [ADL Profile Server](https://profiles.adlnet.gov) for verbs, use-cases, or profiles that your team thinks are a good match. If nothing fits, you can create your own profile. Create a collaborative document that everyone can use and edit.
 
-Here is the verb list our team collaborated on. This was refined after examining general learning goals and iterated on as we progressed through the storyboard.
+Here is the verb list our team collaborated on, nothing fancy… just a Google Sheet (you can find the whole sheet [here](https://docs.google.com/spreadsheets/d/1qf47gYZWVAjUKNVpsd0DShU309cwUStDkfxgojpdWrY/edit?usp=sharing#gid=0).
 
 ![Our team's verb list](https://i.imgur.com/rtjgZPB.png)
 
-Importantly, none of this is set in stone. We iterated. For example, tracking multiple completions was discovered as a core functionality later on, and the team had a discussion on the most sensible way to achieve this. We captured it in this document.
+None of this is set in stone. We iterated. For example, tracking multiple completions was discovered as a core functionality later on, and the team had a discussion on the most sensible way to achieve this. We captured it in this document. Your team should welcome change! 
 
 ### Design Code Together 
 
-You can develop code collaboratively without writing a single line. Teams, which may include the domain expert, the developer, the data person, and the learning champion, can work together on xAPI statements. Consider, for example, a team designing an app with a `big, red scary button`:
+You can develop code collaboratively without writing a single line. Teams, which should include the domain expert, the developer, the data person, and the learning champion, can work together on building the best xAPI statements. Consider, for example, a team designing an app with a `big, red scary button`:
 
 > **Scary button expert:** "That `big red scary button` is really important, because if lots of people click it, I'll know they are brave. And bravery is ideal for learning! I want to know they are ready."
 
@@ -79,20 +79,20 @@ You can develop code collaboratively without writing a single line. Teams, which
 
 > **Scary button expert:** "My team and I have always called it the `Big Red Scary Button.`"
 
-> **Web designer:** "Our css and html guide says we ut dashes between words. How about `big-red-scary-button`?"
+> **Web designer:** "Our css and html guide says we put dashes between words. How about `big-red-scary-button`?"
 
-> **xAPI developer:** "And when the actor clicks with it, I think that's an Interaction according to the ADL profile we're using. So, we'll send the info to the LRS whenever that happens. How about we call our workflow here `send big red scary button statement`?"
+> **xAPI developer:** "And when the actor clicks with it, I think that's an Interaction according to the ADL profile we're using. So, we'll send the info to the LRS whenever that happens. How about we call our workflow here `send the big red scary button statement`?"
 
 > **Data person:** "Yeah, that will make sense. I can track that easily."
 
-… and so on. An output of this conversation can be some logic that everyone on the team can read:
+… and so on. Meanwhile, the  project manager is jotting down notes or writing on a whiteboard to capture the logic:
 
 ```javascript
-sendTheBigRedScaryButtonStatement =
-    buttonID =
+send the big red scary button statement =
+    button ID =
         big-red-scary-button
     actor:
-        actor name
+        learner's name
     verb:
         interacted
     object:
@@ -107,7 +107,7 @@ sendTheBigRedScaryButtonStatement =
             the user told us they were brave by clicking the big-red-scary-button.
 ```
 
-This plain-language is something that everyone on the team could read, workshop, and approve. The cool thing is that it translates to production code. Take a look at the below, and perhaps you can understand the developer's reasoning in broad strokes. In fact, the whole team might even be able to get the gist of the production code — not all the boring details, perhaps — but enough to understand the fundamental logic of what the statement is doing… and if they can understand that, they can review and approve code! 
+This plain-language text is something that (hopefully) everyone on the team could read, workshop, and approve. The cool thing is that it translates pretty well to production code. Take a look at the below, and perhaps you can understand the developer's reasoning in broad strokes. In fact, a team who collaborated on this statement might even be able to understand, in broad strokes, what the javascript below is doing… and if they can understand that, they can collaborate more deeply and effectively with cross-functional teammates! 
 
 ```
 function sendTheBigRedScaryButtonStatement(buttonId) {
@@ -143,9 +143,9 @@ function sendTheBigRedScaryButtonStatement(buttonId) {
 };
 ```
 
-How awesome would it be to design your data before writing a single line of code, to embody your learning objectives in the very bones of your application? 
+How awesome would it be to design your data before writing a single line of code, to embody your learning activities in the very bones of your application? 
 
-Working together to logic out the learning experience's core xAPI statements equips the whole team to collaborate on a higher level, perform code reviews together, maintain their app, deploy and adapt with greater frequency, and avoid writing tedious documentation that can get out-of-sync with reality (the code serves as documentation in and of itself). Realistically your team probably won't be reading complex javascript (nor should they be expected to, that's not their job!), but with a hand in designing things they're going to have a deeper and more meaningful engagement with the data and the measurable learning outcomes. 
+Working together to logic out how the learning experience will measure learning equips the whole team to collaborate on a higher level, perform code reviews together, maintain their app, deploy and adapt with greater frequency, and avoid writing tedious documentation that can get out-of-sync with reality (here, the code serves as documentation in and of itself). Realistically your learning team won't be reading javascript (nor should they be expected to, that's not their job!), but with a hand in designing the code they're going to have a deeper and more meaningful engagement with the data and the measurable learning outcomes they helped define. 
 
 ### Use lo-fi tools for hi-fi output
 
