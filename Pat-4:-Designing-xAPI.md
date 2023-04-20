@@ -4,7 +4,9 @@ This isn't a solution for every team; internal and external environmental factor
 
 ## The Goal
 
-The xAPI statements should match the domain expert's mental model wherever possible. Teams can create environments where SMEs can participate in the creation and revision of xAPI statements without needing to be coders. This allows them to perform basic reviews; a side benefit is that you need minimal documentation because the code uses language everyone can understand. xAPI is then more maintainable. This is a simple definition of [ubiquitous language](https://martinfowler.com/bliki/UbiquitousLanguage.html) — a powerful concept for cross-functional teams. 
+The xAPI code should match the domain expert's mental model wherever possible. ell, I think we call this the SME (subject matter expert) in the L&D World. Teams can create environments where SMEs participate in the concept, creation, and revision of xAPI statements without needing to be coders. This allows them to bake their mental model into the whole project, from the bottom up. Their language will be the language of your data; their workflows will be the workflows of your data. An important side benefit is that you need minimal documentation because the code uses language everyone can understand. xAPI is then more maintainable. 
+
+The core principle of this technique is [ubiquitous language](https://martinfowler.com/bliki/UbiquitousLanguage.html) — a powerful concept for cross-functional teams where they all use the same language, with the same words. For example, the SME calls a learning activity a "steering a boat," then we should have code that corresponds to "steering a boat." We should probably also design the learning experience to have something that behaves like "steering a boat."
 
 ## xAPI
 
