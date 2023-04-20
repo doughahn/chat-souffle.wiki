@@ -14,7 +14,7 @@ At its most basic, an xAPI statement is a simple sentence: it has a subject, a v
 
 `Doug steered the whaleboat.`
 
-```json
+```swift
 Actor: Doug,
 Verb: steered,
 Object: the whaleboat
@@ -37,7 +37,10 @@ CONCEPT NAME - English (en)
 steered
 
 DESCRIPTION - English (en)
-Guide or control the movement of a vehicle, vessel, or aircraft, for example by turning a wheel or operating a rudder. Use with the 'KSA' extension with a value of 'S', with the 'category' extension with a value of 'Continuous Movement', and with the 'interactivity level' extension with a value of 3 or 4.
+Guide or control the movement of a vehicle, vessel, or aircraft, for example by turning a wheel  
+or operating a rudder. Use with the 'KSA' extension with a value of 'S', with the 'category'  
+extension with a value of 'Continuous Movement', and with the 'interactivity level' extension  
+with a value of 3 or 4.
 ```
 
 xAPI is meant to be [interoperable](https://xapi.com/blog/semantic-interoperability/] — you can take any profile and all statements associated with it, and plug them into any other xAPI-configured database! Better yet, you don't have to reinvent the wheel because these incredibly useful dictionaries are public! Anyone can access [robust, open-source profiles](https://profiles.adlnet.gov/search) created by organizations serving a variety of domains — with use-cases from ship navigation to video marketing to the Internet of Things.
