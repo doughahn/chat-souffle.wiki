@@ -4,7 +4,7 @@ This isn't a solution for every team; internal and external environmental factor
 
 ## The Goal
 
-The code should match the domain expert's mental model wherever possible. Teams can create environments where SMEs can participate in the creation and revision of xAPI statements without needing to be coders. This allows them to perform basic reviews; a side benefit is that you need minimal documentation because the code uses language everyone can understand. xAPI is then more maintainable. This is a simple definition of [ubiquitous language](https://martinfowler.com/bliki/UbiquitousLanguage.html) — a powerful concept for cross-functional teams. 
+The xAPI statements should match the domain expert's mental model wherever possible. Teams can create environments where SMEs can participate in the creation and revision of xAPI statements without needing to be coders. This allows them to perform basic reviews; a side benefit is that you need minimal documentation because the code uses language everyone can understand. xAPI is then more maintainable. This is a simple definition of [ubiquitous language](https://martinfowler.com/bliki/UbiquitousLanguage.html) — a powerful concept for cross-functional teams. 
 
 ## xAPI
 
