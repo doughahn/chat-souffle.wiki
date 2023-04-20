@@ -45,7 +45,7 @@ Guide or control the movement of a vehicle, vessel, or aircraft, for
 example by turning a wheel or operating a rudder. 
 ```
 
-In the case above, Doug was operating a sweep oar to steer the boat. Looks liek a good contender for our verb, and we haven't even written a single line of code yet. It almost feels like cheating. 
+In the case above, Doug was operating a sweep oar to steer the boat. Steered certainly looks like a good contender for our verb, and we haven't even written a single line of code yet. It almost feels like cheating. 
 
 xAPI is meant to be [interoperable](https://xapi.com/blog/semantic-interoperability/) — you can take any profile and all statements associated with it, and plug them into any other xAPI-configured database! Better yet, you don't have to reinvent the wheel because these incredibly useful dictionaries are public! Anyone can access [robust, open-source profiles](https://profiles.adlnet.gov/search) with use-cases from ship navigation to video marketing to the internet of things. 
 
