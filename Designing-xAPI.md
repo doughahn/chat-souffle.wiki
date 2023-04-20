@@ -65,7 +65,7 @@ Importantly, none of this is set in stone. We iterated. For example, tracking mu
 
 ### Design Code Together 
 
-You can develop code collaboratively without everyone having to write code themselves. Teams, which may include the domain expert, the developer, the data person, and the learning champion, can work together on xAPI statements. Consider, for example, a team designing an app with a `big, red scary button`:
+You can develop code collaboratively without writing a single line. Teams, which may include the domain expert, the developer, the data person, and the learning champion, can work together on xAPI statements. Consider, for example, a team designing an app with a `big, red scary button`:
 
 > **Scary button expert:** "That `big red scary button` is really important, because if lots of people click it, I'll know they are brave. And bravery is ideal for learning! I want to know they are ready."
 
