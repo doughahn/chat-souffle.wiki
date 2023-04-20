@@ -17,8 +17,8 @@ At its most basic, an xAPI statement is a simple sentence: it has a subject, a v
 `Doug steered the whaleboat.`
 
 ```swift
-Actor: Doug,
-Verb: steered,
+Actor: Doug
+Verb: steered
 Object: the whaleboat
 ```
 
