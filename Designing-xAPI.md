@@ -12,7 +12,7 @@ xAPI is already ubiquitous. It's designed and maintained by a community who want
 
 ### xAPI Statement are Natural Language
 
-At its most basic, an xAPI statement is a simple sentence: it has a subject, a verb, and an object. The verb is always past tense — after all, we can only track what has already happened, not what will or is happening! The subject has always acted upon some sort of object, so we call the subject the actor:
+At its most basic, an xAPI statement is a simple sentence: it has a subject, a verb, and an object. The verb is always past tense — after all, we can only track what has already happened, not what will happen or is happening! The subject has always acted upon some sort of object, so we call them the actor. For example:
 
 `Doug steered the whaleboat.`
 
