@@ -1,6 +1,6 @@
-Below is an outline of what I believe may be a best practice for teams developing xAPI projects in any format. It represents lessons learned from developing and serving as a project manager for our team of volunteers. It borrows a bit from some aspects of [Domain Driven Design](https://martinfowler.com/bliki/DomainDrivenDesign.html). Our xAPI project was not domain-driven; maybe it should have been. In retrospect, the data would have been modeled better if we did it this way.
+Below is an outline of what I believe may be a best practice for teams developing xAPI projects in any format. It represents some lessons learned from coding and serving as a project manager for our team. It borrows a bit from some aspects of [Domain Driven Design](https://martinfowler.com/bliki/DomainDrivenDesign.html). Our xAPI project was not domain-driven; maybe it should have been. 
 
-This isn't a solution for every team; internal and external environmental factors may impose constraints no team can overcome. 
+This isn't a solution for every team; internal and external environmental factors may dictate projects operate in other ways. 
 
 ## The Goal
 
