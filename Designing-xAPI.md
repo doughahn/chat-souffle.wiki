@@ -2,7 +2,7 @@ Below is an outline of what I believe may be a best practice for teams developin
 
 ## The Goal
 
-The code should match the domain expert's mental model. Your SME should be able to read your xAPI and understand what it's tracking. This allows them to perform basic code reviews; a side benefit is that you need minimal documentation because the code uses language everyone can understand. xAPI is then more maintainable. DDD calls this [ubiquitous laguge])https://martinfowler.com/bliki/UbiquitousLanguage.html)
+The code should match the domain expert's mental model. Your SME should be able to read your xAPI and understand what it's tracking. This allows them to perform basic code reviews; a side benefit is that you need minimal documentation because the code uses language everyone can understand. xAPI is then more maintainable. DDD calls this [ubiquitous language])https://martinfowler.com/bliki/UbiquitousLanguage.html)
 
 ## xAPI
 
@@ -43,7 +43,7 @@ extension with a value of 'Continuous Movement', and with the 'interactivity lev
 with a value of 3 or 4.
 ```
 
-xAPI is meant to be [interoperable](https://xapi.com/blog/semantic-interoperability/] — you can take any profile and all statements associated with it, and plug them into any other xAPI-configured database! Better yet, you don't have to reinvent the wheel because these incredibly useful dictionaries are public! Anyone can access [robust, open-source profiles](https://profiles.adlnet.gov/search) created by organizations serving a variety of domains — with use-cases from ship navigation to video marketing to the Internet of Things.
+xAPI is meant to be [interoperable](https://xapi.com/blog/semantic-interoperability/) — you can take any profile and all statements associated with it, and plug them into any other xAPI-configured database! Better yet, you don't have to reinvent the wheel because these incredibly useful dictionaries are public! Anyone can access [robust, open-source profiles](https://profiles.adlnet.gov/search) created by organizations serving a variety of domains — with use-cases from ship navigation to video marketing to the Internet of Things.
 
 If it doesn't exist, you can publish your own profile. 
 
