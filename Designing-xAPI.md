@@ -105,7 +105,7 @@ sendTheBigRedScaryButtonStatement =
             the user told us they were brave by clicking the big-red-scary-button.
 ```
 
-This is something that, perhaps, everyone on the team could read, workshop, and approve. Get in deep enough and the whole team might even be able to get the gist of the production code — not all the boring details, perhaps, but enough to understand the basic logic the developer wrote… and if they can understand that, they can review and approve code! 
+This plain-language is something that everyone on the team could read, workshop, and approve. The cool thing is that it translates to production code. Take a look at the below, and perhaps you can understand the developer's reasoning in broad strokes. In fact, the whole team might even be able to get the gist of the production code — not all the boring details, perhaps — but enough to understand the fundamental logic of what the statement is doing… and if they can understand that, they can review and approve code! 
 
 ```
 function sendTheBigRedScaryButtonStatement(buttonId) {
@@ -143,7 +143,7 @@ function sendTheBigRedScaryButtonStatement(buttonId) {
 
 How awesome would it be to design your data before writing a single line of code, to embody your learning objectives in the very bones of your application? 
 
-Working together to logic out the learning experience's core xAPI statements equips the whole team to collaborate on a higher level, perform code reviews together, maintain their app, deploy and adapt with greater frequency, and avoid writing tedious documentation that can get out-of-sync with reality (the code serves as documentation in and of itself). 
+Working together to logic out the learning experience's core xAPI statements equips the whole team to collaborate on a higher level, perform code reviews together, maintain their app, deploy and adapt with greater frequency, and avoid writing tedious documentation that can get out-of-sync with reality (the code serves as documentation in and of itself). Realistically your team probably won't be reading complex javascript (nor should they be expected to, that's not their job!), but with a hand in designing things they're going to have a deeper and more meaningful engagement with the data and the measurable learning outcomes. 
 
 ### Use lo-fi tools for hi-fi output
 
