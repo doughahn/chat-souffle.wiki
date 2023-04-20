@@ -8,9 +8,9 @@ The xAPI code should match the domain expert's mental model wherever possible. e
 
 The core principle of this technique is [ubiquitous language](https://martinfowler.com/bliki/UbiquitousLanguage.html) — a powerful concept for cross-functional teams where they all use the same language, with the same words. For example, the SME calls a learning activity a "steering a boat," then we should have code that corresponds to "steering a boat." We should probably also design the learning experience to have something that behaves like "steering a boat."
 
-## xAPI
+## xAPI is Language-Based
 
-xAPI is already ubiquitous. It's designed and maintained by a community who wants to leverage non-technical language. This positions it beautifully for cross-functional collaboration.
+xAPI is already ubiquitous. It's designed and maintained by a community who wants to leverage non-technical, learner-centric language. This positions it beautifully for cross-functional collaboration!
 
 ### xAPI Statement are Natural Language
 
