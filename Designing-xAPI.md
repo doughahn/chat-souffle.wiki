@@ -1,5 +1,7 @@
 Below is an outline of what I believe may be a best practice for teams developing xAPI projects in any format. It represents lessons learned from developing and serving as a project manager for our team of volunteers. It borrows a bit from some aspects of [Domain Driven Design](https://martinfowler.com/bliki/DomainDrivenDesign.html). Our xAPI project was not domain-driven; maybe it should have been. In retrospect, the data would have been modeled better if we did it this way.
 
+This isn't a solution for every team; internal and external environmental factors may impose constraints no team can overcome. 
+
 ## The Goal
 
 The code should match the domain expert's mental model. Your SME should be able to read your xAPI and understand what it's tracking. This allows them to perform basic code reviews; a side benefit is that you need minimal documentation because the code uses language everyone can understand. xAPI is then more maintainable. This is a simple definition of [ubiquitous language](https://martinfowler.com/bliki/UbiquitousLanguage.html) — a powerful concept for cross-functional teams. 
