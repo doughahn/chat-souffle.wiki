@@ -159,6 +159,8 @@ Our team's content inventory came in handy after a user wrote to us and said the
 
 As a final note, we can all think about "code" before writing a single line of code. In the example below, some core functionality for navigation clicks, verification, loops, and voids is sketched out. Note that the LRS is outside the boundary of our app.
 
-Megan Torrance of Torrance Learning likes to use a [pipette metaphor](https://www.youtube.com/watch?v=FGJ5_bvk52Q) for non-coders and xAPI novices. Perhaps you can see that in action here. Use whatever works for you — tablet, dry-erase, paper, post-it-notes — there's no wrong way! 
+Megan Torrance of Torrance Learning likes to use a [pipette metaphor](https://www.youtube.com/watch?v=FGJ5_bvk52Q) for non-coders and xAPI novices. Perhaps you can see that in action here. 
 
 ![Rough logic on a board](https://i.imgur.com/XfzZUgM.jpg)
+
+Use whatever works for you — tablet, dry-erase, paper, post-it-notes — there's no wrong way, and that's what makes these projects fun! 
