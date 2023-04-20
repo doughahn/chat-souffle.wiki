@@ -1,0 +1,157 @@
+Below is an outline of what I believe may be a best practice for teams developing xAPI projects in any format. It represents lessons learned from developing and serving as a project manager for our team of volunteers. It borrows a bit from some aspects of [Domain Driven Design](https://martinfowler.com/bliki/DomainDrivenDesign.html). Our xAPI project was not domain-driven; maybe it should have been. In retrospect, the data would have been modeled better if we did it this way.
+
+## The Goal
+
+The code should match the domain expert's mental model. Your SME should be able to read your xAPI and understand what it's tracking. This allows them to perform basic code reviews; a side benefit is that you need minimal documentation because the code uses language everyone can understand. xAPI is then more maintainable. DDD calls this [ubiquitous laguge])https://martinfowler.com/bliki/UbiquitousLanguage.html)
+
+## xAPI
+
+xAPI is already ubiquitous. It's designed and maintained by a community who wants to leverage non-technical language. This positions it beautifully for cross-functional collaboration.
+
+### xAPI Statement are Natural Language
+
+At its most basic, an xAPI statement is a simple sentence: it has a subject, a verb, and an object. The verb is always past tense — after all, we can only track what has already happened, not what will or is happening! The subject has always acted upon some sort of object, so we call the subject the actor:
+
+`Doug steered the whaleboat.`
+
+```json
+Actor: Doug,
+Verb: steered,
+Object: the whaleboat
+```
+
+You don't need to be a coding whiz to understand that, but if you've ever looked at a JSON object, you might see how this can come together in production code. Since it's built with natural language, I believe once xAPI is better known, it will be powerfully leveraged in true domain-driven environments alongside functional programming.
+
+#### Your Team's Dictionary Already Exists (Probably)
+
+xAPI has all the verbs ready to go — with citations! It's just like looking things up in a dictionary, and indeed it's meant for that. Everyone on the team should be able to look at an xAPI statement and reference its meaning. This keeps everyone on the same page. For example, [steered](https://profiles.adlnet.gov/profile/7664a2a0-1da3-4ec1-a3ba-421023d60dc2/concepts/4134edf8-b86e-4362-a844-20185291e400) is a verb used by the Department of Defense Education Activity group. It has a unique identifier and a crystal-clear use-case:
+
+```swift
+IRI - The IRI used to identify this in an xAPI statement.
+https://w3id.org/xapi/dod-isd/verbs/steered
+
+CONCEPT TYPE
+Verb
+
+CONCEPT NAME - English (en)
+steered
+
+DESCRIPTION - English (en)
+Guide or control the movement of a vehicle, vessel, or aircraft, for example by turning a wheel or operating a rudder. Use with the 'KSA' extension with a value of 'S', with the 'category' extension with a value of 'Continuous Movement', and with the 'interactivity level' extension with a value of 3 or 4.
+```
+
+xAPI is meant to be [interoperable](https://xapi.com/blog/semantic-interoperability/] — you can take any profile and all statements associated with it, and plug them into any other xAPI-configured database! Better yet, you don't have to reinvent the wheel because these incredibly useful dictionaries are public! Anyone can access [robust, open-source profiles](https://profiles.adlnet.gov/search) created by organizations serving a variety of domains — with use-cases from ship navigation to video marketing to the Internet of Things.
+
+If it doesn't exist, you can publish your own profile. 
+
+#### Collaborate to discover ubiquitous language
+
+Discovering your ubiquitous language is not a one-way process. It should involve the domain expert — the SME — first and foremost, as well as the data people, engineers, learning professionals, and anyone else who's going to make an impact on your project (even a champion learner). In short: the whole team! Here are some exercises that might jump-start an xAPI project:
+
+  - Discuss your learners and what information you want to collect from them. Should they be placed into groups? Maybe you already have compelling personas to use that the team wants to codify into their data. These and more are likely your first Actors.
+  - Discuss (or review) learning objectives and how they will be measured. This is the beginning of your Objects.
+  - Poke around the [ADL Profile Server](https://profiles.adlnet.gov) for verbs, use-cases, or profiles that your team thinks are a good match. If nothing fits, you can create your own profile. Create a collaborative document that everyone can use and edit.
+
+Here is the verb list our team collaborated on. This was refined after examining general learning goals and iterated on as we progressed through the storyboard.
+
+![Our team's verb list](https://i.imgur.com/rtjgZPB.png)
+
+Importantly, none of this is set in stone. We iterated. For example, tracking multiple completions was discovered as a core functionality later on, and the team had a discussion on the most sensible way to achieve this. We captured it in this document.
+
+### Design Code Together 
+
+You can develop code collaboratively without everyone having to write code themselves. Teams, which may include the domain expert, the developer, the data person, and the learning champion, can work together on xAPI statements. Consider, for example, a team designing an app with a `big, red scary button`:
+
+> **Scary button expert:** "That `big red scary button` is really important, because if lots of people click it, I'll know they are brave. And bravery is ideal for learning! I want to know they are ready."
+
+> **xAPI developer:** "Is the button on every page?"
+
+> **Learning designer:** "Common learning wisdom says one `big red scary button`'s enough."
+
+> **Web designer:** "I can add a unique name to it, if there's only one. What should we call it?"
+
+> **Scary button expert:** "My team and I have always called it the `Big Red Scary Button.`"
+
+> **Web designer:** "When I code, I like to put dashes between words, How about `big-red-scary-button`?"
+
+> **xAPI developer:** "And when the actor clicks with it, I think that's an Interaction according to the ADL profile we're using. So, we'll send the info to the LRS whenever that happens. How about we call our workflow here `send the big red scary button statement`?""
+
+> **Data person:** "Yeah, that will make sense. I can track that easily."
+
+An output of this conversation can be some logic that everyone on the team can read:
+
+```javascript
+sendTheBigRedScaryButtonStatement =
+    buttonID =
+        big-red-scary-button
+    actor:
+        actor name
+    verb:
+        interacted
+    object:
+        unique id:
+            our-website.com/big-red-scary-button
+        definition:
+            name:
+                big-red-scary-button
+            description:
+                wow! [actor name] clicked the big-red-scary-button! :D
+        result:
+            the user told us they were brave by clicking the big-red-scary-button.
+```
+
+This is something that, perhaps, everyone on the team could read, workshop, and approve. They might even be able to parse the meaning of the production statement — not the details, perhaps, but they might at least understand the core logic:
+
+```
+function sendTheBigRedScaryButtonStatement(buttonId) {
+  setupXAPIConfig();
+  var actorName = actor;
+  var actorEmail = "team@chatsouffle.com";
+
+  var statement = {
+    "actor": {
+      "mbox": "mailto:" + actorEmail,
+      "name": actorName,
+      "objectType": "Agent"
+    },
+    "verb": {
+      "id": "http://adlnet.gov/expapi/verbs/interacted",
+      "display": { "en-US": "interacted" }
+    },
+    "object": {
+      "id": "https://doughahn.github.io/chat-souffle/" + buttonId,
+      "definition": {
+        "name": { "en-US": buttonId },
+        "description": { "en-US": "wow! " + actor + " clicked the " + buttonId + " :D" },
+      },
+      "objectType": "Activity"
+    },
+    "result": {
+      "response": actor + " told us they were ready to learn by clicking the " + buttonId
+    }
+  };
+  
+  // Send the xAPI statement
+  sendXAPIStatement(statement, buttonId);
+};
+```
+
+Working together to logic out the learning experience's core xAPI statements equips the whole team to collaborate on a higher level, perform code reviews together, maintain their app, deploy and adapt with greater frequency, and avoid writing tedious documentation that can get out-of-sync with reality (the code serves as documentation in and of itself).
+
+### Use lo-fi tools for hi-fi output
+
+Twine, being a nonlinear experience, required some collaboration on user flow. This, of course, should embody learning objectives and functionality. Drawing a map (and collaborating on it!) was very helpful to the team — the learning professionals were able to get a bird's-eye view of their storyboard, the data people were able to think about flow, and the developer was able to frame out nodes faster.
+
+![Our team's Twine map](https://i.imgur.com/dOIqvkc.jpg)
+
+Twine also requires each page to have a unique title, which is great for hooking into bits of code. It's also something logical learning designers and data people can examine. Performing a collaborative audit of the learning experience can help everyone understand things from a content governance perspective.
+
+Our team's content inventory came in handy after a user wrote to us and said they wanted a progress tracker. We built a map of all the passages in the Twine game with a JavaScript array that used the page titles. This document was crucial in turning that around quickly.
+
+![Our team's content inventory](https://i.imgur.com/Hh6leH7.png)
+
+As a final note, we can all think about "code" before writing a single line of code. In the example below, some core functionality for navigation clicks, verification, loops, and voids is sketched out. Note that the LRS is outside the boundary of our app.
+
+Megan Torrance of Torrance Learning likes to use a [pipette metaphor](https://www.youtube.com/watch?v=FGJ5_bvk52Q) for non-coders and xAPI novices. Perhaps you can see that in action here. Use whatever works for you — tablet, dry-erase, paper, post-it-notes — there's no wrong way! 
+
+![Rough logic on a board](https://i.imgur.com/XfzZUgM.jpg)
