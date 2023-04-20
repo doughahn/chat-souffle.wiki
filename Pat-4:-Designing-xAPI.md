@@ -107,7 +107,7 @@ send the big red scary button statement =
             the user told us they were brave by clicking the big-red-scary-button.
 ```
 
-This plain-language text is something that (hopefully) everyone on the team could read, workshop, and approve. The cool thing is that it translates pretty well to production code. Take a look at the below, and perhaps you can understand the developer's reasoning in broad strokes. In fact, a team who collaborated on this statement might even be able to understand, in broad strokes, what the javascript below is doing… and if they can understand that, they can collaborate more deeply and effectively with cross-functional teammates! 
+This plain-language text is something that (hopefully) everyone on the team could read, workshop, and approve. The cool thing is that it translates pretty well to production code. Take a look at the below. In fact, a team who designed this statement together can probably to understand, in broad strokes, what the function below is doing… and if they can understand that, they can collaborate more deeply and effectively with cross-functional teammates! 
 
 ```
 function sendTheBigRedScaryButtonStatement(buttonId) {
