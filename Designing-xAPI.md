@@ -77,13 +77,13 @@ You can develop code collaboratively without writing a single line. Teams, which
 
 > **Scary button expert:** "My team and I have always called it the `Big Red Scary Button.`"
 
-> **Web designer:** "When I code, I like to put dashes between words, How about `big-red-scary-button`?"
+> **Web designer:** "Our css and html guide says we ut dashes between words. How about `big-red-scary-button`?"
 
-> **xAPI developer:** "And when the actor clicks with it, I think that's an Interaction according to the ADL profile we're using. So, we'll send the info to the LRS whenever that happens. How about we call our workflow here `send the big red scary button statement`?""
+> **xAPI developer:** "And when the actor clicks with it, I think that's an Interaction according to the ADL profile we're using. So, we'll send the info to the LRS whenever that happens. How about we call our workflow here `send big red scary button statement`?"
 
 > **Data person:** "Yeah, that will make sense. I can track that easily."
 
-An output of this conversation can be some logic that everyone on the team can read:
+… and so on. An output of this conversation can be some logic that everyone on the team can read:
 
 ```javascript
 sendTheBigRedScaryButtonStatement =
