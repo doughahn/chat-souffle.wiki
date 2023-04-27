@@ -57,7 +57,7 @@ Discovering your ubiquitous language is not a one-way process. It should involve
 
   - Discuss your learners and what information you want to collect from them. Should they be placed into groups? Maybe you already have compelling personas to use that the team wants to embody with data. These and more are likely your first Actors, as well as the seeds of more refined xAPI like contexts.
   - Discuss (or review) learning objectives and how they will be measured. This is the beginning of your Objects.
-  - Poke around the [ADL Profile Server](https://profiles.adlnet.gov) for verbs, use-cases, or profiles that your team thinks are a good match. If nothing fits, you can create your own profile. Create a collaborative document that everyone can use and edit.
+  - Poke around the [ADL Profile Server](https://profiles.adlnet.gov) for verbs or [xAPI Concepts Viewer](https://tools.xapi.ly/concepts/#/), use-cases, or profiles that your team thinks are a good match. If nothing fits, you can create your own profile. Create a collaborative document that everyone can use and edit.
 
 Here is the verb list our team collaborated on, nothing fancy… just a Google Sheet (you can find the whole sheet [here](https://docs.google.com/spreadsheets/d/1qf47gYZWVAjUKNVpsd0DShU309cwUStDkfxgojpdWrY/edit?usp=sharing#gid=0).
 
