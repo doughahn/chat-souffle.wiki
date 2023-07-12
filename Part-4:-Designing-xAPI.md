@@ -28,7 +28,7 @@ You don't need to be a coding whiz to understand that, but if you've ever looked
 
 #### Your Team's Dictionary Already Exists (Probably)
 
-xAPI has all the verbs ready to go—with citations! It's just like looking things up in a dictionary, and indeed it's meant for that. Everyone on the team can look at an xAPI JSON statement and find a reference its meaning, just in case they forget or need a refresher. This keeps everyone on the same page. For example, [steered](https://profiles.adlnet.gov/profile/7664a2a0-1da3-4ec1-a3ba-421023d60dc2/concepts/4134edf8-b86e-4362-a844-20185291e400) is a verb used by the Department of Defense Education Activity group. It has a unique identifier and a crystal-clear use-case:
+xAPI has all the verbs ready to go—with citations! It's just like looking things up in a dictionary, and indeed it's meant for that. Everyone on the team can look at an xAPI JSON statement and find a reference for its meaning, just in case they forget or need a refresher. This keeps everyone on the same page. For example, [steered](https://profiles.adlnet.gov/profile/7664a2a0-1da3-4ec1-a3ba-421023d60dc2/concepts/4134edf8-b86e-4362-a844-20185291e400) is a verb used by the Department of Defense Education Activity group. It has a unique identifier and a crystal-clear use-case:
 
 ```swift
 IRI - The IRI used to identify this in an xAPI statement.
@@ -63,7 +63,7 @@ Here is the verb list our team collaborated on, nothing fancy… just a Google S
 
 ![Our team's verb list](https://i.imgur.com/rtjgZPB.png)
 
-None of this is set in stone. We iterated. For example, tracking multiple completions was discovered as a core functionality later on, and the team had a discussion on the most sensible way to achieve this. We captured it in this document. Your team should welcome change! 
+None of this is set in stone. We iterated. For example, tracking multiple completions was discovered as a core functionality later on, and the team had a discussion about the most sensible way to achieve this. We captured it in this document. Your team should welcome change! 
 
 ### Design Code Together 
 
@@ -107,7 +107,7 @@ send the big red scary button statement =
             the user told us they were brave by clicking the big-red-scary-button.
 ```
 
-This plain-language text is something that (hopefully) everyone on the team could read, workshop, and approve. The cool thing is that it translates pretty well to production code. Take a look at the below. In fact, a team who designed this statement together can probably to understand, in broad strokes, what the function below is doing… and if they can understand that, they can collaborate more deeply and effectively with cross-functional teammates! 
+This plain-language text is something that (hopefully) everyone on the team could read, workshop, and approve. The cool thing is that it translates pretty well to production code. Take a look at the below. In fact, a team who designed this statement together can probably understand, in broad strokes, what the function below is doing…and if they can understand that, they can collaborate more deeply and effectively with cross-functional teammates! 
 
 ```
 function sendTheBigRedScaryButtonStatement(buttonId) {
@@ -145,7 +145,7 @@ function sendTheBigRedScaryButtonStatement(buttonId) {
 
 How awesome would it be to design your data before writing a single line of code, to embody your learning activities in the very bones of your application? 
 
-Working together to logic out how the learning experience will measure learning equips the whole team to collaborate on a higher level, perform code reviews together, maintain their app, deploy and adapt with greater frequency, and avoid writing tedious documentation that can get out-of-sync with reality (here, the code serves as documentation in and of itself). Realistically your learning team won't be reading javascript (nor should they be expected to, that's not their job!), but with a hand in designing the code they're going to have a deeper and more meaningful engagement with the data and the measurable learning outcomes they helped define. 
+Working together to "logic out" how the learning experience will measure learning equips the whole team to collaborate on a higher level, perform code reviews together, maintain their app, deploy and adapt with greater frequency, and avoid writing tedious documentation that can get out-of-sync with reality (here, the code serves as documentation in and of itself). Realistically your learning team won't be reading javascript (nor should they be expected to—that's not their job!), but with a hand in designing the code they're going to have a deeper and more meaningful engagement with the data and the measurable learning outcomes they helped define. 
 
 ### Use lo-fi tools for hi-fi output
 
@@ -153,7 +153,7 @@ Twine, being a nonlinear experience, required some collaboration on user flow. T
 
 ![Our team's Twine map](https://i.imgur.com/dOIqvkc.jpg)
 
-Twine also requires each page to have a unique title, which is great for hooking into bits of code. It's also something logical learning designers and data people can examine. Performing a collaborative audit of the learning experience can help everyone understand things from a content governance perspective.
+Twine also requires each page to have a unique title, which is great for hooking into bits of code. It's also something logical that learning designers and data people can examine. Performing a collaborative audit of the learning experience can help everyone understand things from a content governance perspective.
 
 Our team's content inventory came in handy after a user wrote to us and said they wanted a progress tracker. We built a map of all the passages in the Twine game with a JavaScript array that used the page titles. This document was crucial in turning that around quickly.
 
