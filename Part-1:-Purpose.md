@@ -9,7 +9,7 @@ We divided our goals into 3 domains, each with their own components:
 ### xAPI + Open Source Goals
 
 1. Deploy an experience for the community using free and open-source tools so users can take advantage of the interoperability of xAPI 
-1. Allow users to take advantage of the resources open-source communities share
+1. Allow users to take advantage of the resources that open-source communities share
 
 ### Analytics Goals
 
