@@ -1,9 +1,9 @@
-Our team at the [Learning Guild's](https://www.learningguild.com/) Spring 2023 cohort built an app using [Twine](https://twinery.org/) and [xAPI](https://xapi.com/overview/). Most of the us only knew a little bit about these tools at the outset, but by the end we created a complete learning experience that recorded thousands of statements about AI sentiment from learning industry professionals. 
+Our team at the [Learning Guild's](https://www.learningguild.com/) Spring 2023 cohort built an app using [Twine](https://twinery.org/) and [xAPI](https://xapi.com/overview/). Most of us only knew a little bit about these tools at the outset, but by the end of the 10-week course we created a complete learning experience that recorded thousands of statements about AI sentiment from learning industry professionals.
 
 This wiki is for anyone interested in learning about how we:
 
 - Managed our project
-- Collaborated with a cross-functional team
+- Collaborated within a cross-functional team
 - Built an application using Twine and xAPI
 
 We hope this wiki can help others empower their own teams and enable the community to collaborate on new levels.
@@ -21,7 +21,7 @@ Twine is a free, open-source, cross-platform tool for making interactive, branch
 - Dialogue trees 
 - Complete nonsense
 
-Our team believe that it's a great platform for scenario-based learning. Since Twine it compiles your work into a single, gigantic HTML page it also provides the most simple platform to load in xAPI. 
+Our team believes that it's a great platform for scenario-based learning. Since Twine compiles your work into a single, gigantic HTML page, it naturally provides the most simple way to load in xAPI. 
 
 ## Some well-known Twine games:
 
@@ -35,10 +35,10 @@ xAPI is a standard that captures data in a consistent format for anyone who's tr
 
 You can define your own verbs and nouns and objects, and even make your own dictionaries for your project. However many organizations share theirs freely, so there is no need to reinvent the wheel. Organizations from the US Navy to universities have their libraries available for use in your own projects. 
 
-Finally, one of the neat things about the xAPI standard is it's mobile. Databases can share info with each other, and you can just spin up a brand new one for the same project and everything will work out fine (for example you could do that here, just hook up a new learning record store to this project and collect data). 
+Finally, one of the neat things about the xAPI standard is: it's interoperable. Databases can share info with each other, and you can just spin up a brand new one for the same project and everything will work out fine (for example you could do that here—just hook up a new learning record store to this project and collect data). 
 
 ## Running this Project 
 
-You can download the index file of this project and run the whole experience on your machine. You can use the project's structure to build run your own project in a similar way… all you need is a web browser and a text editor and a free [learning record store](https://xapi.com/learning-record-store/)! If you want to share it with the world, you will want a web host (we're using [GitHub pages](https://github.com/pricing)). 
+You can download the index file of this project and run the whole experience on your machine. You can use the project's structure to build your own project in a similar way…all you need is a web browser and a text editor and a free [learning record store](https://xapi.com/learning-record-store/)! If you want to share it with the world, you will want a web host (we're using [GitHub pages](https://github.com/pricing)). 
 
 Go ahead, [download the repository](https://github.com/doughahn/chat-souffle) and play! 
