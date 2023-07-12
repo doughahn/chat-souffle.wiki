@@ -1,8 +1,8 @@
-We want to send xAPI statements to a learning record store (or, LRS). By following xAPI standards you can send to *any* xAPI-enabled LRS!
+We want to send xAPI statements to a Learning Record Store (or LRS). By following xAPI standards you can send to any xAPI-enabled LRS!
 
 ## Setting up an LRS
 
-In this section, we will walk you through the process of setting up a Learning Record Store (LRS) using Veracity Learning. 
+In this section, we will walk you through the process of setting up a Learning Record Store using Veracity Learning. 
 
 1. [Create an account on Veracity Learning](https://lrs.io/docs/manual/basics/#Creating-an-Account)
 2. [Create an LRS](https://lrs.io/docs/manual/basics/#Creating-LRSs)
@@ -16,14 +16,14 @@ In this section, we will walk you through the process of setting up a Learning R
 At last! After setting up the Tweego Boilerplate and your LRS, organize your project files according to the following recommendations (or your own, if you so choose; this guide is following the file structure of this project):
 
 1. Look inside the `src/scripts` folder, at the `config` directory. This directory will store your xAPI dependencies and configuration files.
-2. Look in `xapi-config.js` inside the config directory, change the items after the parenthesis to your usrename and password. This project uses two LRS's, one for development and one for production. Just use the same one, or make two LRS's (and two keys) in Veracity!
+2. Look in `xapi-config.js` inside the config directory, change the items after the parenthesis to your username and password. This project uses two LRS's, one for development and one for production. Just use the same one, or make two LRS's (and two keys) in Veracity!
 
 > :pencil2: **A note on Security**  
 > This method potentially exposes your key to the world. Depending on your project, this may or may not be OK. You can set up environment variables for your project, but that's outside the scope of this project. 
 
 ## Organize! 
 
-Now, you should see the following file structure… in your sidebar… or something similar:
+Now, you should see the following file structure in your sidebar (or something similar):
 
 ```
 …
@@ -53,7 +53,7 @@ src
 
 The relevant parts are above. You can probably ignore everything else that isn’t in the diagram above. 
 
-Tweego grabs all this stuff and jams it onto a single HTML page, so you can organize however you want — you just have to tell the compiler what to grab by adding the file to your `build.js` file:
+Tweego grabs all this stuff and jams it onto a single HTML page, so you can organize however you want—you just have to tell the compiler what to grab by adding the file to your `build.js` file:
 
 ```
 const files = {
@@ -81,7 +81,7 @@ This contains your xAPI configuration files, and how it connects to the LRS. You
 
 #### Helpers Folder
 
-This is just a place to store your reusable functions, which are often themselves parts of other functions. If you find yourself repeating the same code over and over, it's a good candidate for a helper function. For example, we use a function to set the xAPI statement and log its results in the console, instead of re-writing that code by hand every time we write a new statement! This keeps out code maintainable, because you only want to change one thing later on not dozens of things. 
+This is just a place to store your reusable functions, which are often themselves parts of other functions. If you find yourself repeating the same code over and over, it's a good candidate for a helper function. For example, we use a function to set the xAPI statement and log its results in the console, instead of re-writing that code by hand every time we write a new statement! This keeps our code maintainable, because you only want to change one thing later on–not dozens of things.
 
 #### Statements Folder
 
@@ -92,7 +92,7 @@ Here's the good stuff. We organized our xAPI statements by Verb. As the project 
 
 ## Compile the Code
 
-First, our Twine app has TWO LRS's! Our preferred method is to separate test data from real user data. So, we use two Veracity LRSs. When we test, we compile using a development variable, and when we push to production were use a production variable. 
+First, our Twine app has TWO LRS's! Our preferred method is to separate test data from real user data. So, we use two Veracity LRSs. When we test, we compile using a development variable, and when we push to production we use a production variable. 
 
 You need to tell Tweego which environment you're using before compiling if you want to use a similar setup! Look at `/scripts/xapi-config.js` and find the following lines:
 
@@ -121,7 +121,7 @@ If you're in Visual Studio Code, go to `Terminal` -> `New Terminal`. A terminal 
 npm run build:test
 ```
 
-to compile the project to the `/dist` directory. (this should be changed by the project owner to a `/test` directory later and is on the list). You should now see a file names `soufflé's.html` in your folder. You can double click it and run the Twine experience in your browser of choice! 
+To compile the project to the `/dist` directory. (This should be changed by the project owner to a `/test` directory later and is on the list.) You should now see a file named `soufflé's.html` in your folder. You can double click it and run the Twine experience in your browser of choice! 
 
 When you are ready for production, type
 
