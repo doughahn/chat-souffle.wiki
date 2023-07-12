@@ -1,4 +1,4 @@
-Our team at the [Learning Guild's](https://www.learningguild.com/) Spring 2023 cohort built an app using [Twine](https://twinery.org/) and [xAPI](https://xapi.com/overview/). Most of the us only knew a little bit about these tools at the outset, but by the end we created a complete learning experience that recorded thousands of statements about AI sentiment, from real people. 
+Our team at the [Learning Guild's](https://www.learningguild.com/) Spring 2023 cohort built an app using [Twine](https://twinery.org/) and [xAPI](https://xapi.com/overview/). Most of the us only knew a little bit about these tools at the outset, but by the end we created a complete learning experience that recorded thousands of statements about AI sentiment from learning industry professionals. 
 
 This wiki is for anyone interested in learning about how we:
 
@@ -6,27 +6,28 @@ This wiki is for anyone interested in learning about how we:
 - Collaborated with a cross-functional team
 - Built an application using Twine and xAPI
 
-We hope this wiki can help others manage their own project teams, and enable the community to build more amazing things! 
+We hope this wiki can help others empower their own teams and enable the community to collaborate on new levels.
 
 ## What's Twine?
 
 Twine is a free, open-source, cross-platform tool for making interactive, branching, mobile-friendly, narrative webpages. You can build:
 
-- Nonfiction essays
-- Role-playing games
+- Essays
+- Roleplaying games
 - Poetry
 - Visual novels
 - Procedurally-generated text
 - Interactive graphic novels
-- Dialogue trees for games
+- Dialogue trees 
 - Complete nonsense
 
-It's a great platform for scenario-based learning. As it compiles your content into a single HTML page, it also provides a simple platform to load in xAPI. 
+Our team believe that it's a great platform for scenario-based learning. Since Twine it compiles your work into a single, gigantic HTML page it also provides the most simple platform to load in xAPI. 
 
-**Some well-known Twine games:**
+## Some well-known Twine games:
 
-- [Cat Petting Simulator](https://neongrey.itch.io/pet-that-cat) — Pet cats, virtually!
-- [Depression Quest](http://www.depressionquest.com/dqfinal.html) — An educational RPG designed to help others better empathize with mental illness.
+- [Cat Petting Simulator](https://neongrey.itch.io/pet-that-cat): Pet cats, virtually!
+- [Depression Quest](http://www.depressionquest.com/dqfinal.html): An educational RPG designed to help others empathize with mental illness.
+- [Horse Master](https://tommchenry.itch.io/horse-master): Rear a horse and earn the most coveted tenured position in the world: Horse Master.
 
 ## What's xAPI?
 
