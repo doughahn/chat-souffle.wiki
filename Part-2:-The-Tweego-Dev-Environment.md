@@ -4,9 +4,9 @@ You can download twine as a graphical app, and start building a simple story rig
 
 ![The default Twine app. It is easy to use, but more appropriate for simple projects.](https://i.imgur.com/4Jm0BIm.png)
 
-However, the Twine app is limited. For example, you can only have one universal js file in it, and if you're writing a lot of xAPI statements that file will get unwieldily fast! Our project needed a lot of custom code, so we chose to use Tweego. 
+However, the Twine app is limited. For example, you can only have one universal Javascript file in it, and if you're writing a lot of xAPI statements that file will get unwieldy fast! Our project needed a lot of custom code, so we chose to use Tweego. 
 
-[Tweego](http://www.motoslave.net/tweego/) is a command-line compiler for Twine games that provides several advantages over the Twine GUI app. While the Twine app is a great starting point for creating interactive fiction, Tweego allows for a more flexible and powerful development experience. That means you can use your preferred coding environment! This was our developer's preferred environment; not the file organization with xapi js statement organized by verb. 
+[Tweego](http://www.motoslave.net/tweego/) is a command-line compiler for Twine games that provides several advantages over the Twine GUI app. While the Twine app is a great starting point for creating interactive fiction, Tweego allows for a more flexible and powerful development experience. That means you can use your preferred coding environment! This was our developer's preferred environment; note the file organization with xAPI JS statement organized by verb. 
 
 ![Visual Studio Code running Tweego to organize files](https://i.imgur.com/kTmI9DY.png)
 
@@ -16,7 +16,7 @@ However, the Twine app is limited. For example, you can only have one universal 
 - **Better file organization**: With Tweego, you can organize your project files in a more structured way, separating passages, stylesheets, and scripts into different folders. This makes it easier to manage and maintain your project as it grows in complexity.
 Syntax highlighting: By using a code editor with syntax highlighting support for Twee, you can quickly identify errors and improve the readability of your code.
 - **Integration with version control systems**: Tweego allows you to work with version control systems like Git, making it easier to collaborate with others, track changes, and maintain multiple versions of your project. This means you can *collaborate* with other authors.
-- **Automation and build tools**: With Tweego, you can integrate your Twine project into an automated build process or use build tools like Webpack or Gulp, which can help optimize your project's performance and streamline your development workflow. This project will use some basic NPM commanbds to build your project. 
+- **Automation and build tools**: With Tweego, you can integrate your Twine project into an automated build process or use build tools like Webpack or Gulp, which can help optimize your project's performance and streamline your development workflow. This project will use some basic [Node Package Manager](https://www.npmjs.com/package/npm/v/8.4.0) commands to build your project. 
 
 #### Install Tweego
 
@@ -26,7 +26,7 @@ You will need to use your command line.
 1. Visit the Tweego [GitHub releases page](https://github.com/tmedwards/tweego/releases).
 1. Download the appropriate Tweego version for your operating system (Windows, macOS, or Linux).
 1. Extract the downloaded ZIP file to a location of your choice.
-1. Add the extracted folder to your system's PATH environment variable. This will allow you to run the tweego command from anywhere in your terminal or command prompt. You can follow [these instructions](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/) for Windows 10, or [these instructions](https://coolestguidesontheplanet.com/add-shell-path-osx/) for macOS.
+1. Add the extracted folder to your system's PATH environment variable. This will allow you to run the Tweego command from anywhere in your terminal or command prompt. You can follow [these instructions](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/) for Windows 10, or [these instructions](https://coolestguidesontheplanet.com/add-shell-path-osx/) for macOS.
 
 We used the [Tweego boilerplate](https://github.com/ChapelR/tweego-setup) to start this project. Please refer to their readme for full documentation. 
 
