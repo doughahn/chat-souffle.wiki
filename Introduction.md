@@ -28,6 +28,13 @@ It's a great platform for scenario-based learning. As it compiles your content i
 - [Cat Petting Simulator](https://neongrey.itch.io/pet-that-cat) — Pet cats, virtually!
 - [Depression Quest](http://www.depressionquest.com/dqfinal.html) — An educational RPG designed to help others better empathize with mental illness.
 
+## What's xAPI?
+
+xAPI is a standard that captures data in a consistent format for anyone who's trying to track their users' learning progress. It's based on fundamental grammar like nouns, verbs, and objects. This simple structure bakes in uniformity, while also being highly flexible. Think *"I did this."* 
+
+You can define your own verbs and nouns and objects, and even make your own dictionaries for your project. However many organizations share theirs freely, so there is no need to reinvent the wheel. Organizations from the US Navy to universities have their libraries available for use in your own projects. 
+
+Finally, one of the neat things about the xAPI standard is it's mobile. Databases can share info with each other, and you can just spin up a brand new one for the same project and everything will work out fine (for example you could do that here, just hook up a new learning record store to this project and collect data). 
 
 ## Running this Project 
 
