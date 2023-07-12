@@ -1,8 +1,4 @@
-## Purpose
-
-We want to build an interoperable learning experience with *free* tools that anyone can use. Nothing used to build this project cost money; Veracity provides a small LRS at the free tier, twine is free, and Visual Studio Code is free. Twine is open source, and has an awesome community of creative people willing to share their knowledge. 
-
-You can download the index file and run the whole experience on your machine. You don't even need a web host (though we're using GitHub pages). Go ahead, download the repository and play! Just make sure to set up your own LRS and configure it in `/scripts/xapiconfig.js` so you can access your own data. 
+We wanted to build an interoperable learning experience with *free* tools that anyone can use. We achieved that. Veracity provides a small learning record store (essentially, a database) at the free tier, Twine is free, and Visual Studio Code (the editor our lead developer used) is free. Twine is open source and has a community of creative and technical developers sharing their expertise on Reddit and the [infiction.org](https://intfiction.org/c/authoring/twine/46) communities. 
 
 ### Goals
 
