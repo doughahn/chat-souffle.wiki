@@ -10,8 +10,6 @@ We hope this wiki can help others manage their own project teams, and enable the
 
 ## What's Twine?
 
-## Twine
-
 Twine is a free, open-source, cross-platform tool for making interactive, branching, mobile-friendly, narrative webpages. You can build:
 
 - Nonfiction essays
