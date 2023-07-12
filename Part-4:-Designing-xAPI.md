@@ -6,7 +6,7 @@ This isn't a solution for every team; internal and external environmental factor
 
 The xAPI code should match the domain expert's mental model wherever possible. This might be articulated by the learning designer, or the SME (subject matter expert) depending on how your project is structured. Teams can create environments where everyone participates in the concept, creation, and revision of xAPI statements without needing to be coders. This allows them to bake their mental model into the whole project, from the bottom up. Their language will be the language of your data; their story will be the story of your data. An important side benefit is that you need minimal documentation because the code uses language everyone can understand. xAPI is then more maintainable. 
 
-The core principle of this technique is [ubiquitous language](https://martinfowler.com/bliki/UbiquitousLanguage.html) — a powerful concept for cross-functional teams where they all use the same language, with the same words. For example, the SME calls a learning activity a "steering a boat," then we should have code that corresponds to "steering a boat." We should probably also design the learning experience to have something that behaves like "steering a boat."
+The core principle of this technique is [ubiquitous language](https://martinfowler.com/bliki/UbiquitousLanguage.html)—a powerful concept for cross-functional teams where they all use the same language, with the same words. For example, if the SME calls a learning activity "steering a boat," then we should have code that corresponds to "steering a boat." We might also design the learning experience to have behavior similar to "steering a boat."
 
 ## xAPI is Language-Based
 
@@ -14,7 +14,7 @@ xAPI is already ubiquitous. It's designed and maintained by a community who want
 
 ### xAPI Statements are Natural Language
 
-At its most basic, an xAPI statement is a simple sentence: it has a subject, a verb, and an object. The verb is always past tense — after all, we can only track what has already happened, not what will happen or is happening! The subject has always acted upon some sort of object, so we call them the actor. For example:
+At its most basic, an xAPI statement is a simple sentence: it has a subject, a verb, and an object. The verb is always past tense—after all, we can only track what has already happened, not what will happen or is happening! The subject has always acted upon some sort of object, so we call them the actor. For example:
 
 `Doug steered whaleboat #10.`
 
@@ -28,7 +28,7 @@ You don't need to be a coding whiz to understand that, but if you've ever looked
 
 #### Your Team's Dictionary Already Exists (Probably)
 
-xAPI has all the verbs ready to go — with citations! It's just like looking things up in a dictionary, and indeed it's meant for that. Everyone on the team can look at an xAPI JSON statement and find a reference its meaning, just in case they forget or need a refresher. This keeps everyone on the same page. For example, [steered](https://profiles.adlnet.gov/profile/7664a2a0-1da3-4ec1-a3ba-421023d60dc2/concepts/4134edf8-b86e-4362-a844-20185291e400) is a verb used by the Department of Defense Education Activity group. It has a unique identifier and a crystal-clear use-case:
+xAPI has all the verbs ready to go—with citations! It's just like looking things up in a dictionary, and indeed it's meant for that. Everyone on the team can look at an xAPI JSON statement and find a reference its meaning, just in case they forget or need a refresher. This keeps everyone on the same page. For example, [steered](https://profiles.adlnet.gov/profile/7664a2a0-1da3-4ec1-a3ba-421023d60dc2/concepts/4134edf8-b86e-4362-a844-20185291e400) is a verb used by the Department of Defense Education Activity group. It has a unique identifier and a crystal-clear use-case:
 
 ```swift
 IRI - The IRI used to identify this in an xAPI statement.
@@ -47,13 +47,13 @@ example by turning a wheel or operating a rudder.
 
 In the case above, Doug was operating a sweep oar to steer the boat. Steered certainly looks like a good contender for our verb, and we haven't even written a single line of code yet. It almost feels like cheating. 
 
-xAPI is meant to be [interoperable](https://xapi.com/blog/semantic-interoperability/) — you can take any profile and all statements associated with it, and plug them into any other xAPI-configured database! Better yet, you don't have to reinvent the wheel because these incredibly useful dictionaries are public! Anyone can access [robust, open-source profiles](https://profiles.adlnet.gov/search) with use-cases from ship navigation to video marketing to the internet of things. 
+xAPI is meant to be [interoperable](https://xapi.com/blog/semantic-interoperability/)—you can take any profile and all statements associated with it, and plug them into any other xAPI-configured database! Better yet, you don't have to reinvent the wheel because these incredibly useful dictionaries are public! Anyone can access [robust, open-source profiles](https://profiles.adlnet.gov/search) with use-cases from ship navigation to video marketing to the internet of things. 
 
 If it doesn't exist, you can even publish your own profile. In fact, we may soon need one for AI projects. 
 
 #### Collaborate to discover ubiquitous language
 
-Discovering your ubiquitous language is not a one-way process. It should involve the domain expert — the SME — first and foremost, as well as the data people, engineers, learning professionals, and anyone else who's going to make an impact on your project (a champion learner too). In short: the whole team! Here are some exercises that might jump-start an xAPI project:
+Discovering your ubiquitous language is not a one-way process. It should involve the domain expert—the SME—first and foremost, as well as the data people, engineers, learning professionals, and anyone else who's going to make an impact on your project (a champion learner too). In short: the whole team! Here are some exercises that might jump-start an xAPI project:
 
   - Discuss your learners and what information you want to collect from them. Should they be placed into groups? Maybe you already have compelling personas to use that the team wants to embody with data. These and more are likely your first Actors, as well as the seeds of more refined xAPI like contexts.
   - Discuss (or review) learning objectives and how they will be measured. This is the beginning of your Objects.
@@ -149,7 +149,7 @@ Working together to logic out how the learning experience will measure learning 
 
 ### Use lo-fi tools for hi-fi output
 
-Twine, being a nonlinear experience, required some collaboration on user flow. This, of course, should embody learning objectives and functionality. Drawing a map (and collaborating on it!) was very helpful to the team — the learning professionals were able to get a bird's-eye view of their storyboard, the data people were able to think about flow, and the developer was able to frame out nodes faster.
+Twine, being a nonlinear experience, required some collaboration on user flow. This, of course, should embody learning objectives and functionality. Drawing a map (and collaborating on it!) was very helpful to the team—the learning professionals were able to get a bird's-eye view of their storyboard, the data people were able to think about flow, and the developer was able to frame out nodes faster.
 
 ![Our team's Twine map](https://i.imgur.com/dOIqvkc.jpg)
 
@@ -165,4 +165,4 @@ Megan Torrance of Torrance Learning likes to use a [pipette metaphor](https://ww
 
 ![Rough logic on a board](https://i.imgur.com/XfzZUgM.jpg)
 
-Use whatever works for you — tablet, dry-erase, paper, post-it-notes — there's no wrong way, and that's what makes these projects fun! 
+Use whatever works for you—tablet, dry-erase, paper, post-it-notes—there's no wrong way, and that's what makes these projects fun! 
